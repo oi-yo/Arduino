@@ -1,0 +1,81 @@
+{
+  "properties": [
+    {
+      "identifier": "fall_event",
+      "name": "摔倒事件状态",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "检测到摔倒事件",
+      "dataType": {
+        "type": "bool",
+        "specs": {
+          "true": "摔倒事件发生",
+          "false": "正常状态"
+        }
+      }
+    },
+    {
+      "identifier": "fall_time",
+      "name": "摔倒事件发生时间",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "最后一次摔倒事件发生的时间",
+      "dataType": {
+        "type": "string",
+        "specs": {
+          "length": 32
+        }
+      }
+    },
+    {
+      "identifier": "acceleration",
+      "name": "总加速度",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "三轴加速度合成值",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": 0,
+          "max": 20,
+          "unit": "g",
+          "step": 0.1
+        }
+      }
+    },
+    {
+      "identifier": "pitch",
+      "name": "俯仰角",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "设备俯仰角度",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": -180,
+          "max": 180,
+          "unit": "°",
+          "step": 0.1
+        }
+      }
+    },
+    {
+      "identifier": "roll",
+      "name": "横滚角",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "设备横滚角度",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": -180,
+          "max": 180,
+          "unit": "°",
+          "step": 0.1
+        }
+      }
+    }
+  ],
+  "events": [],
+  "services": []
+}
